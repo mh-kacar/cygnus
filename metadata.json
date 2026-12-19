@@ -1,0 +1,6 @@
+{
+  "name": "Cygnus-X: 3D Evren Keşif Simülatörü",
+  "description": "Gargantua / Cygnus X-Prime kara deliği, 5 ana gezegen ve yeni yıldız sistemleriyle donatılmış etkileşimli 3D Three.js uzay keşif simülasyonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
